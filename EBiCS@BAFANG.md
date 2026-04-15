@@ -8,6 +8,9 @@ Disclaimer:
 * There is no power reduction on low voltage or high motor temperature at the moment, you have to keep an eye on these values yourself!  
 * There is no restriction on battery and motor current settings, so don't blame the authors, if you burn your system because of excessive power demand!  
 
+Ready to use bin files can be found in the [releases area](https://github.com/EBiCS/BAFANG_GD32F303RCT6/releases).  
+The list of working/not working features can be found there in change log of each release.
+
 The bin files can be flashed with the [Open Bafang Canable Tool](https://github.com/mdi-9/bafang_canable_pro/releases) or with the original BESST tool.  
 The position sensor calibration has to be executed once after flashing the firmware.
 
