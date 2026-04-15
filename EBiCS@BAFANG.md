@@ -9,12 +9,12 @@ Disclaimer:
 * There is no restriction on battery and motor current settings, so don't blame the authors, if you burn your system because of excessive power demand!  
 
 Ready to use bin files can be found in the [releases area](https://github.com/EBiCS/BAFANG_GD32F303RCT6/releases).  
-The list of working/not working features can be found there in change log of each release.
+The list of working/not working features can be found in the change log of each release.
 
 The bin files can be flashed with the [Open Bafang Canable Tool](https://github.com/mdi-9/bafang_canable_pro/releases) or with the original BESST tool.  
 The position sensor calibration has to be executed once after flashing the firmware.
 
-The canable tool can be used to setup most relevant parameters, but some fields have a different meaning than in the original Bafang firmware and some fields have no function at all yet, see the screenshot in the readme.
+The canable tool can be used to setup most relevant parameters, but some fields have a different meaning than in the original Bafang firmware and some fields have no function at all yet, see the screenshots in the readme.
 
 Attention: the button "Torquesensor Calibration" is used to reset all parameters to their default values!
 
