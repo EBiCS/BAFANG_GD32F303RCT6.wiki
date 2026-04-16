@@ -5,6 +5,8 @@ This firmware works for the Bafang M510, M560 middrives and the CR A101.C Hub mo
 Disclaimer:  
 * This is a hobby project. All you are doing with this project is on your own risk. The authors do not accept any liability for damage to property or personal injury!
 * It is strongly recommented to use a fuse between controller and battery.  
+* There is no power reduction on low voltage or high motor temperature at the moment, you have to keep an eye on these values yourself!  
+This feature is available from [Commit f915817](https://github.com/EBiCS/BAFANG_GD32F303RCT6/commit/f91581798ea3dee249d1ff1104f94187e041df82) but not in the latest official release.
 * There is no restriction on battery and motor current settings, so don't blame the authors, if you burn your system because of excessive power demand!  
 
 Ready to use bin files can be found in the [releases area](https://github.com/EBiCS/BAFANG_GD32F303RCT6/releases).  
