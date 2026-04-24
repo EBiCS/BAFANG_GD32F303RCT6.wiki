@@ -19,7 +19,7 @@ _Rotor speed = gear ratio * cadence_
  
 Therefore, the cadence cancels out of the equation.  
 
-_Gear ratio * ~~Cadence~~ * Motor torque = Assistance factor * ~~Cadence~~ * Torque at the crank_  
+_gear ratio * ~~Cadence~~ * Motor torque = Assistance factor * ~~Cadence~~ * Torque at the crank_  
 
 Solving for torque yields:  
 _Motor torque = Assistance factor * Torque at the crank / Gear ratio_ 
