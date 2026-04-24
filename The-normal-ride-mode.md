@@ -39,6 +39,9 @@ For each support level, a percentage of the maximum motor current defined in the
 
 The assist factor can now be adjusted in various ways to suit your personal preferences.
 
+### The global Multiplier
+The global multiplier at the top of the Assist Table (Full) tab let you define the overall level of the assitance. If you want to increase the assistance independend from all detailed settings, without increasing the maximum motor current limit, set a higher value here.
+
 ### Smoothing the torque signal 
 The torque curve at the crank does not remain constant over one crank revolution, but rather takes the form of two positive sine half-waves. If this torque signal were used directly to control the motor, the result would be very pulsating assistance. That is why the torque signal is smoothed.
 The “Torque Filter” parameter allows you to set the filtering strength for each assist level. The higher the value, the less pulsating the assist is, but the slower it responds to changes in torque initiated by the rider.
