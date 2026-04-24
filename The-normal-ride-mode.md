@@ -14,7 +14,7 @@ _Human power = cadence * torque at the crank_
 So we can write:  
 _Rotor speed * motor torque = assistance factor * cadence * torque at the crank_
 
-With a middrive motor, the rotor speed is always in a constant ratio to the cadence due to the internal gear
+With a middrive motor, the rotor speed is always in a constant ratio to the cadence due to the internal gear  
 _Motor speed = gear ratio * cadence_  
  
 Therefore, the cadence cancels out of the equation.  
