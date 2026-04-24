@@ -1,7 +1,9 @@
+### Basics
+
 The basic principle of the firmware is the relationship  
 _Motor power = assistance factor * human power_ 
 
-Mechanicalpower is speed * torque 
+Mechanical power is speed * torque 
 
 For the motor, this means:  
 _Motor power = rotor speed * motor torque_  
@@ -32,7 +34,16 @@ The various constants in the formula can be combined into a single constant:
 
 _Motor current = System constant * Assistance factor * Torque at the crank_  
 
-______
+### Maximum Motor Current per assist level
+For each support level, a percentage of the maximum motor current defined in the “max Current on Low Charge” field is specified in the “Current limit” column.
+
+The assist factor can now be adjusted in various ways to suit your personal preferences.
+
+### Smoothing the torque signal 
+The torque curve at the crank does not remain constant over one crank revolution, but rather takes the form of two positive sine half-waves. If this torque signal were used directly to control the motor, the result would be very pulsating assistance. That is why the torque signal is smoothed.
+The “Torque Filter” parameter allows you to set the filtering strength for each assist level. The higher the value, the less pulsating the assist is, but the slower it responds to changes in torque initiated by the rider.
+
+![torque filtering](https://github.com/EBiCS/BAFANG_GD32F303RCT6/blob/M560/documentation/Torque_filtering_factor.png)
 
 
 
