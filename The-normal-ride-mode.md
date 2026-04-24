@@ -46,7 +46,7 @@ The “Torque Filter” parameter allows you to set the filtering strength for e
 ![torque filtering](https://github.com/EBiCS/BAFANG_GD32F303RCT6/blob/M560/documentation/Torque_filtering_factor.png)
 
 ### Define the cadence dependence of the motor current
-As explained above, the cadence for a mid-drive motor is derived from the simple equation: motor power = assistance factor * human power. Nevertheless, some riders prefer proportionally greater assistance at higher cadences. This can be adjusted using the cadence exponent. The smaller the parameter, the greater the influence of cadence.
+As explained above, the cadence for a mid-drive motor is derived from the simple equation: _motor power = assistance factor * human power_. Nevertheless, some riders prefer proportionally greater assistance at higher cadences. This can be adjusted using the cadence exponent, field "Expected Range on Full Charge". The smaller the value, the greater the influence of cadence.
 For high values, there is virtually no influence; the multiplier always remains 1. The allowed range for the exponent is 0 to 255 (8bit)
 
 ![Cadence exponent](https://github.com/EBiCS/BAFANG_GD32F303RCT6/blob/M560/documentation/Cadence_Exponent.png)
