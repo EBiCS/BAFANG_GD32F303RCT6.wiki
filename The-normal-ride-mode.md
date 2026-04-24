@@ -27,7 +27,7 @@ _Motor torque = Assistance factor * Torque at the crank / Gear ratio_
 The motor torque depends solely on the motor current and the motor constant K<sub>M</sub>.  
 _Motor torque = Motor current * K<sub>M</sub>_
 
-It follows that: 
+It follows that:  
 _Motor current = Assistance factor * Torque at the crank / (Gear ratio * K<sub>M</sub>)_
 
 The various constants in the formula can be combined into a single constant:  
