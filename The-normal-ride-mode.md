@@ -56,7 +56,7 @@ For high values, there is virtually no influence; the multiplier always remains 
 
 ### Define the speed dependence of the motor current
 In the torque table, a percentage scaling of the motor current per assistance level can be individually set for 5 equally sized speed ranges. The speed ranges are distributed across the set speed limit, regardless of whether the Legal flag is set. If the current speed is higher than the set speed limit, the last value in the column is used.
-For example, for a speed limit of 25 km/h, the ranges are:
+For example, for a speed limit of 25 km/h, the ranges are:  
 0 to 5 km/h  
 5 to 10 km/h  
 10 to 15 km/h  
