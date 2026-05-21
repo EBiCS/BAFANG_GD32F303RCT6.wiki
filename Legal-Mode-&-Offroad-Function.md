@@ -1,4 +1,5 @@
 Legal Mode & Offroad Function
+
 What is Legal Mode?
 Legal mode activates the speed limiter (e.g., 25 km/h) and restricts walk assist to walking speed, so the bike is road-legal.
 How to Enable Legal Mode
