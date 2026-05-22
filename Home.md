@@ -1,6 +1,6 @@
 # Welcome to the Wiki of the EBiCS@Bafang project!
 
-This firmware works for the Bafang M510, M560 middrives and the CR A101.C Hub motor controller at the moment.
+This firmware works for the Bafang M510, M560 and M820 middrives and the CR A101.C Hub motor controller at the moment.
 
 Disclaimer:  
 * This is a hobby project. All you are doing with this project is on your own risk. The authors do not accept any liability for damage to property or personal injury!
