@@ -65,4 +65,4 @@ For example, for a speed limit of 25 km/h, the ranges are:
 
 If you are wondering why 6 values must be set per assistance level, that is correct, since we need a start and an end value.
 
-![Speed Ranges](https://github.com/EBiCS/BAFANG_GD32F303RCT6/blob/M560/documentation/Speed_Ranges.png)
+![speed ranges](https://github.com/EBiCS/BAFANG_GD32F303RCT6/blob/M510%2BM560/documentation/Speed_Ranges.png)
