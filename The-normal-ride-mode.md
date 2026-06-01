@@ -46,7 +46,7 @@ The global multiplier at the top of the Assist Table (Full) tab let you define t
 The torque curve at the crank does not remain constant over one crank revolution, but rather takes the form of two positive sine half-waves. If this torque signal were used directly to control the motor, the result would be very pulsating assistance. That is why the torque signal is smoothed.
 The “Torque Filter” parameter allows you to set the filtering strength for each assist level. The higher the value, the less pulsating the assist is, but the slower it responds to changes in torque initiated by the rider.
 
-![torque filtering](https://github.com/EBiCS/BAFANG_GD32F303RCT6/blob/M560/documentation/Torque_filtering_factor.png)
+![torque filtering](https://github.com/EBiCS/BAFANG_GD32F303RCT6/blob/M510%2BM560/documentation/Torque_filtering_factor.png)
 
 ### Define the cadence dependence of the motor current
 As explained above, the assistance for a middrive motor is derived from the simple equation: _Motor current = System constant * Assistance factor * Torque at the crank_. Nevertheless, some riders prefer proportionally greater assistance at higher cadences. This can be adjusted using the cadence exponent, field "Expected Range on Full Charge". The smaller the value, the greater the influence of cadence.
