@@ -52,7 +52,7 @@ The “Torque Filter” parameter allows you to set the filtering strength for e
 As explained above, the assistance for a middrive motor is derived from the simple equation: _Motor current = System constant * Assistance factor * Torque at the crank_. Nevertheless, some riders prefer proportionally greater assistance at higher cadences. This can be adjusted using the cadence exponent, field "Expected Range on Full Charge". The smaller the value, the greater the influence of cadence.
 For high values, there is virtually no influence; the multiplier always remains 1. The allowed range for the exponent is 0 to 255 (8bit)
 
-![Cadence exponent](https://github.com/EBiCS/BAFANG_GD32F303RCT6/blob/M560/documentation/Cadence_Exponent.png)
+![cadence exponent](https://github.com/EBiCS/BAFANG_GD32F303RCT6/blob/M510%2BM560/documentation/Cadence_Exponent.png)
 
 ### Define the speed dependence of the motor current
 In the torque table, a percentage scaling of the motor current per assistance level can be individually set for 5 equally sized speed ranges. The speed ranges are distributed across the set speed limit, regardless of whether the Legal flag is set. If the current speed is higher than the set speed limit, the last value in the column is used.
