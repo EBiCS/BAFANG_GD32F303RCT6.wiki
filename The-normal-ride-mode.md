@@ -82,3 +82,10 @@ For example, for a speed limit of 25 km/h, the ranges are:
 If you are wondering why 6 values must be set per assistance level, that is correct, since we need a start and an end value.
 
 ![speed ranges](https://github.com/EBiCS/BAFANG_GD32F303RCT6/blob/M510%2BM560/documentation/Speed_Ranges.png)
+
+### Define the timeout and current decay
+the motor stops, if you stop pedaling. Two paramters are defining the stopping behaviour:  
+**PAS timeout** defines, how long the motor runs, after the last stroke on the pedal was detected. The detection is a combination of the PAS pulses and the torquesignal.   
+**Current Decay on Timeout**:To avoid a hard, noisy stop of the motor, you can define a current decay factor. The lower the value, the smoother the decay, but the longer the override. Values from 0 to 255 are valid.
+
+![current decay](https://github.com/EBiCS/BAFANG_GD32F303RCT6/blob/M510+M560/documentation/Current_Decay_Behaviour.png?raw=true)
