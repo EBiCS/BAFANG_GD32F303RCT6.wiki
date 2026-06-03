@@ -1,7 +1,7 @@
 ### Legal Mode & Offroad Function
 
 **What is Legal Mode?**  
-Legal mode activates the speed limiter (e.g., 25 km/h) and restricts walk assist to walking speed, so the bike is road-legal.  
+Legal mode activates the speed limiter (e.g., 25 km/h) and restricts the throttle with no pedaling to walking speed, so the bike is road-legal.  
 
 **How to Enable Legal Mode:**   
 In Bafang Canable Tool, go to the General tab and set Coaster Brake Support = 1.   
