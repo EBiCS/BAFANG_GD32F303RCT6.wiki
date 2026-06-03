@@ -6,7 +6,7 @@ Settings in the controller tab:
 2. define a maximum motor current, this defines the maximum torque, take care of your gears! This value is scaled by various parameters during riding.
 
 Settings in the Assist (Full) tab:  
-1. set a global multiplier for the assist strenght
+1. set a global multiplier for the assist strenght, my favorite setting is 20. This is a factor, not a percentage. It summarizes all system constants like the torquesensor sensitivity, the motor constant ...
 2. set a percentage of the maximum motor current for each assist level
 3. set a percentage of the speed limit for each assist level
 4. set the speed dependent assist ratio for each assist level in the torque table (Parameter Block 2)
