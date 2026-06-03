@@ -1,3 +1,19 @@
+### Summary
+If you are not satisfied with the default setting, you can tune your system by adjusting many parameters.  
+
+Settings in the controller tab:  
+1. define a maximum battery current according to the specification of your battery. This limit is not influenced by any other setting.
+2. define a maximum motor current, this defines the maximum torque, take care of your gears! This value is scaled by various parameters during riding.
+
+Settings in the Assist (Full) tab:  
+1. set a global multiplier for the assist strenght
+2. set a percentage of the maximum motor current for each assist level
+3. set a percentage of the speed limit for each assist level
+4. set the speed dependent assist ratio for each assist level in the torque table (Parameter Block 2)
+
+For further fine tuning, read the following carefully
+
+
 ### Basics
 
 The basic principle of the firmware is the relationship  
