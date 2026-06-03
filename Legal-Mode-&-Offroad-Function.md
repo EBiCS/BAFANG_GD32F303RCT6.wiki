@@ -7,7 +7,8 @@ Legal mode activates the speed limiter (e.g., 25 km/h) and restricts walk assist
 In Bafang Canable Tool, go to the General tab and set Coaster Brake Support = 1.   
 
 **Temporarily Disabling the Speed Limit (Offroad):**   
-When Legal Mode is on, you can temporarily remove the speed limit with a button sequence on your display. 
+When Legal Mode is on, you can temporarily remove the speed limit with a button sequence on your display. The sequence can be set as "Magic Number" in the Controller tab of the Canable Tool. The default sequence is Eco → Off → Eco. Take care, that the levels are sent with different numbers in the Bafang Protocol, you have to "translate" the level into the corresponding number. See this table:
+[level matching](https://github.com/OpenSourceEBike/Bafang_M500_M600/tree/main/CANBUS#level-matching)
  
 Procedure (for HMI 245 display):  
 1. From any assist level other than Eco, press: Eco → Off → Eco  
