@@ -26,7 +26,7 @@ The sequence acts like a key code. When you enter Eco → Off → Eco, the contr
 |---|---|---|
 |Off | - | No speed limit at all|  
 |On | Not entered | Speed limit active (legal)|  
-|On | Eco -> Off -> Eco | Speed limit temporarily removed until next restart|  
+|On | Eco -> Off -> Eco | Speed limit temporarily removed until next restart or next code input|  
 
 
 **What Happens After Power Off:**  
