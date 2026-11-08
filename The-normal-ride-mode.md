@@ -4,6 +4,7 @@ If you are not satisfied with the default setting, you can tune your system by a
 Settings in the controller tab:  
 1. define a maximum battery current according to the specification of your battery. This limit is not influenced by any other setting.
 2. define a maximum motor current, this defines the maximum torque, take care of your gears! This value is scaled by various parameters during riding.
+3. define the torquesensor threshold (field GearRatio), the default value is 800mV (8.00). If the motor engages accidently while standing on the pedals in difficult terrain, set a higher value here. The value is multiplicated by 100 in the Canable Tool, so set 9.00 for 900mV for example.
 
 Settings in the Assist (Full) tab:  
 1. set a global multiplier for the assist strenght, my favorite setting is 20. This is a factor, not a percentage. It summarizes all system constants like the torquesensor sensitivity, the motor constant ...
@@ -89,3 +90,11 @@ the motor stops, if you stop pedaling. Two paramters are defining the stopping b
 **Current Decay on Timeout**:To avoid a hard, noisy stop of the motor, you can define a current decay factor. The lower the value, the smoother the decay, but the longer the override. Values from 0 to 255 are valid.
 
 ![current decay](https://github.com/EBiCS/BAFANG_GD32F303RCT6/blob/M510+M560/documentation/Current_Decay_Behaviour.png?raw=true)
+
+### Use the drag compensation feature  
+Some users block the clutch between the cranks and the motor. This clutch often fails, if you use high power settings.
+With a blocked clutch, you always turn the motor with the pedals, even if the motor is not powered. To overcome this additional friction from the gears and bearings, you can add a small amount of motor torque that is applied if the pedals are turning without load from the rider. You can set the strength of this feature by the field _Drag compensation strength_ In legal mode, it behaves like a simple PAS assistance. If the pedals are turning without load, it starts, if the pedals stop, the motor stops also immediatly.  
+In offroad mode, the motor tries to keep the chainwheel at a slow speed for four seconds after stopping pedaling. This allows you to change gears while not pedaling in a diffucult riding situation 
+
+ 
+
