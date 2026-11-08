@@ -93,7 +93,7 @@ the motor stops, if you stop pedaling. Two paramters are defining the stopping b
 
 ### Use the drag compensation feature  
 Some users block the clutch between the cranks and the motor. This clutch often fails, if you use high power settings.
-With a blocked clutch, you always turn the motor with the pedals, even if the motor is not powered. To overcome this additional friction from the gears and bearings, you can add a small amount of motor torque that is applied if the pedals are turning without load from the rider. You can set the strength of this feature by the field _Drag compensation strength_ In legal mode, it behaves like a simple PAS assistance. If the pedals are turning without load, it starts, if the pedals stop, the motor stops also immediatly.  
+With a blocked clutch, you always turn the motor with the pedals, even if the motor is not powered. To overcome this additional friction from the gears and bearings, you can add a small amount of motor torque that is applied if the pedals are turning without load from the rider. You can set the strength of this feature by the field _Drag compensation strength_, a zero disables this feature. In legal mode, it behaves like a simple PAS assistance. If the pedals are turning without load, it starts, if the pedals stop, the motor stops also immediatly.  
 In offroad mode, the motor tries to keep the chainwheel at a slow speed for four seconds after stopping pedaling. This allows you to change gears while not pedaling in a diffucult riding situation 
 
  
